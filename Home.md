@@ -1,11 +1,11 @@
 Playground for new Wicket components. Current implementations:
 
-* [[ HTML5 Files Dropable Panel | 1.-HTML5-Files-Dropable-Panel ]] 
-* [[ HTML5 Responsive Images | 2.-HTML5-Responsive-Images ]] 
-* [[ HTML5 Import | 3.-HTML5-Import ]] 
-* [[ HTML5 ObserveBehavior | 4.-HTML5-Observe-Behavior ]] 
-* [[ HTML5 Video Audio Tags | 5.-HTML5-Video---Audio-Tags ]] 
-* [[ HTML5 Shapes | 6.-HTML5-Shapes ]] 
-* [[ HTML5 WebRTC Integration | 7.-HTML5-WebRTC-Integration ]] 
-* [[ CssUrlReplacer | 8.-CssUrlReplacer ]] 
-* [[ CanvasImage | 9.-CanvasImage ]] 
+* [[ HTML5 Files Dropable Panel | 1.-HTML5-Files-Dropable-Panel ]] - Will remain in this repo
+* [[ HTML5 Responsive Images | 2.-HTML5-Responsive-Images ]] - Integrated in Wicket 7.0.0-M5
+* [[ HTML5 Import | 3.-HTML5-Import ]] - Integrated in Wicket 7.0.0-M5 and Wicket 6.19.0
+* [[ HTML5 ObserveBehavior | 4.-HTML5-Observe-Behavior ]] - Will remain in this repo
+* [[ HTML5 Video Audio Tags | 5.-HTML5-Video---Audio-Tags ]] - In evaluation phase
+* [[ HTML5 Shapes | 6.-HTML5-Shapes ]] - Integrated in Wicketstuff 6.19.0 and Wicketstuff 7.0.0-M5
+* [[ HTML5 WebRTC Integration | 7.-HTML5-WebRTC-Integration ]] - In evaluation phase
+* [[ CssUrlReplacer | 8.-CssUrlReplacer ]] - In evaluation phase
+* [[ CanvasImage | 9.-CanvasImage ]] - In evaluation phase
