@@ -6,6 +6,6 @@ Playground for new Wicket components. Current implementations:
 * HTML5 ObserveBehavior
 * HTML5 Video Audio Tags
 * HTML5 Shapes
-* Wicket WebRTC Integration
+* HTML5 WebRTC Integration
 * CssUrlReplacer
 * CanvasImage
