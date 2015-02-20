@@ -7,5 +7,5 @@ Playground for new Wicket components. Current implementations:
 * [[ HTML5 Video Audio Tags | 5.-HTML5-Video---Audio-Tags ]] - In evaluation phase
 * [[ HTML5 Shapes | 6.-HTML5-Shapes ]] - Integrated in Wicketstuff 7.0.0-M5 and Wicketstuff 6.19.0
 * [[ HTML5 WebRTC Integration | 7.-HTML5-WebRTC-Integration ]] - In evaluation phase
-* [[ CssUrlReplacer | 8.-CssUrlReplacer ]] - Integrated in Wicket 7.0.0-M6 and Wicket 6.20.0
-* [[ CanvasImage | 9.-CanvasImage ]] - Integrated in Wicketstuff 7.0.0-M6 and Wicketstuff 6.20.0
+* [[ HTML5 CanvasImage | 8.-HTML5-CanvasImage ]] - Integrated in Wicketstuff 7.0.0-M6 and Wicketstuff 6.20.0
+* [[ CssUrlReplacer | 9.-CssUrlReplacer ]] - Integrated in Wicket 7.0.0-M6 and Wicket 6.20.0
