@@ -13,6 +13,6 @@ Playground for new Wicket components. Current implementations:
 
 **IMPORTANT**
 -------------
-For each component that is integrated, please refer to the other repositories (e.g. wicket - https://github.com/apache/wicket / wicketstuff - https://github.com/wicketstuff/core)
+For each component that is integrated, please refer to the repository the component is integrated in. (e.g. wicket - https://github.com/apache/wicket / wicketstuff - https://github.com/wicketstuff/core)
 
-Integrated components are not well maintained in this repository!
+*Integrated components are not well maintained in this repository!*
