@@ -11,7 +11,7 @@ Playground for new Wicket components. Current implementations:
 * [[ CssUrlReplacer | 09.-CssUrlReplacer ]] - Integrated in Wicket 7.0.0-M6 and Wicket 6.20.0
 * [[ ReplacingResourceModel | 10.-ReplacingResourceModel ]] - In evaluation phase
 
-!!! IMPORTANT !!! 
+**IMPORTANT**
 For each component that is integrated, please refer to the other repositories (e.g. wicket - https://github.com/apache/wicket / wicketstuff - https://github.com/wicketstuff/core)
 
 Integrated components are not well maintained in this repository!
