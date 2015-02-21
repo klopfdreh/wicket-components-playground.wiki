@@ -10,3 +10,8 @@ Playground for new Wicket components. Current implementations:
 * [[ HTML5 CanvasImage | 08.-HTML5-CanvasImage ]] - Integrated in Wicketstuff 7.0.0-M6 and Wicketstuff 6.20.0
 * [[ CssUrlReplacer | 09.-CssUrlReplacer ]] - Integrated in Wicket 7.0.0-M6 and Wicket 6.20.0
 * [[ ReplacingResourceModel | 10.-ReplacingResourceModel ]] - In evaluation phase
+
+!!! IMPORTANT !!! 
+For each component that is integrated, please refer to the other repositories (e.g. wicket - https://github.com/apache/wicket / wicketstuff - https://github.com/wicketstuff/core)
+
+Integrated components are not well maintained in this repository!
