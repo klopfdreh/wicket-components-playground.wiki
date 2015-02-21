@@ -1,4 +1,7 @@
-Playground for new Wicket components. Current implementations:
+*Playground for new Wicket components.*
+
+**Current implementations:**
+-------------
 
 * [[ HTML5 Files Dropable Panel | 01.-HTML5-Files-Dropable-Panel ]] - Will remain in this repo
 * [[ HTML5 Responsive Images | 02.-HTML5-Responsive-Images ]] - Integrated in Wicket 7.0.0-M5
