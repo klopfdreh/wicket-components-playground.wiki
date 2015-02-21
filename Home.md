@@ -1,6 +1,6 @@
 *Playground for new Wicket components.*
 
-**Current implementations:**
+**Current implementations**
 -------------
 
 * [[ HTML5 Files Dropable Panel | 01.-HTML5-Files-Dropable-Panel ]] - Will remain in this repo
