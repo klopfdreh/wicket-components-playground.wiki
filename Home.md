@@ -13,6 +13,9 @@
 * [[ HTML5 CanvasImage | 08.-HTML5-CanvasImage ]] - Integrated in Wicketstuff 7.0.0-M6 and Wicketstuff 6.20.0
 * [[ CssUrlReplacer | 09.-CssUrlReplacer ]] - Integrated in Wicket 7.0.0-M6 and Wicket 6.20.0
 * [[ ReplacingResourceModel | 10.-ReplacingResourceModel ]] - Integrated in Wicket 7.0.0-M6 and Wicket 6.20.0
+* [[ HTML5 WebVTT Generator | 11.-HTML5-WebVTT-Generator ]] - In evaluation phase
+
+
 
 **IMPORTANT**
 -------------
