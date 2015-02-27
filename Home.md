@@ -14,6 +14,7 @@
 * [[ CssUrlReplacer | 09.-CssUrlReplacer ]] - Integrated in Wicket 7.0.0-M6 and Wicket 6.20.0
 * [[ ReplacingResourceModel | 10.-ReplacingResourceModel ]] - Integrated in Wicketstuff 7.0.0-M6 and Wicketstuff 6.20.0
 * [[ HTML5 WebVTT API | 11.-HTML5-WebVTT-API ]] - In evaluation phase
+* [[ HTML5 Progress | 12.-HTML5-Progress ]] - In evaluation phase
 
 
 
