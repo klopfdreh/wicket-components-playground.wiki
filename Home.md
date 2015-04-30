@@ -9,11 +9,11 @@
 * [[ HTML5 ObserveBehavior | 04.-HTML5-Observe-Behavior ]] - Will remain in this repo
 * [[ HTML5 Video Audio Tags | 05.-HTML5-Video---Audio-Tags ]] - Integrated in Wicket 7.0.0
 * [[ HTML5 Shapes | 06.-HTML5-Shapes ]] - Integrated in Wicketstuff 7.0.0-M5 / 6.19.0
-* [[ HTML5 WebRTC Integration | 07.-HTML5-WebRTC-Integration ]] - Integrated in Wicketstuff 7.0.0-M6 / 6.20.0
+* [[ HTML5 WebRTC Integration | 07.-HTML5-WebRTC-Integration ]] - Integrated in Wicketstuff 7.0.0-M6
 * [[ HTML5 CanvasImage | 08.-HTML5-CanvasImage ]] - Integrated in Wicketstuff 7.0.0-M6 / 6.20.0
 * [[ CssUrlReplacer | 09.-CssUrlReplacer ]] - Integrated in Wicket 7.0.0 / 6.20.0
 * [[ ReplacingResourceModel | 10.-ReplacingResourceModel ]] - Integrated in Wicketstuff 7.0.0-M6 / 6.20.0
-* [[ HTML5 WebVTT API | 11.-HTML5-WebVTT-API ]] - Integrated in Wicketstuff 7.0.0-M6 / 6.20.0
+* [[ HTML5 WebVTT API | 11.-HTML5-WebVTT-API ]] - Integrated in Wicketstuff 7.0.0-M6
 * [[ HTML5 Progress | 12.-HTML5-Progress ]] - In evaluation phase
 
 
