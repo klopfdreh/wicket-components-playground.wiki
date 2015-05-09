@@ -15,6 +15,7 @@
 * [[ ReplacingResourceModel | 10.-ReplacingResourceModel ]] - Integrated in Wicketstuff 7.0.0-M6 / 6.20.0
 * [[ HTML5 WebVTT API | 11.-HTML5-WebVTT-API ]] - Integrated in Wicketstuff 7.0.0-M6
 * [[ HTML5 Progress | 12.-HTML5-Progress ]] - In evaluation phase
+* [[ HTML5 MediaUploadField API | 13.-HTML5-MediaUploadField-API ]] - In evaluation phase
 
 
 
