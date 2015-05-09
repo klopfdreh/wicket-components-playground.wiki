@@ -23,4 +23,4 @@
 -------------
 For each component that is integrated, please refer to the repository the component is integrated in. (e.g. wicket - https://github.com/apache/wicket / wicketstuff - https://github.com/wicketstuff/core)
 
-*Integrated components are not well maintained in this repository and may be deleted soon!*
+*Integrated components are not well maintained in this repository and may be removed soon!*
