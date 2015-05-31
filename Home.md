@@ -17,7 +17,7 @@
 * [[ HTML5 Progress | 12.-HTML5-Progress ]] - In evaluation phase
 * [[ HTML5 MediaUploadField API | 13.-HTML5-MediaUploadField-API ]] - In evaluation phase
 * [[ HTML5 OutputField API | 14.-HTML5-OutputField-API ]] - In evaluation phase
-* [[ DropZoneFileUpload | 15.-DropZoneFileUpload ]] - Integrated in Wicket Bootstrap 0.9.9
+* [[ DropZoneFileUpload | 15.-DropZoneFileUpload ]] - Integrated in Wicket Bootstrap Extensions 0.9.9
 
 **IMPORTANT**
 -------------
