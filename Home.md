@@ -14,8 +14,8 @@
 * [[ CssUrlReplacer | 09.-CssUrlReplacer ]] - Integrated in Wicket 7.0.0 / 6.20.0
 * [[ ReplacingResourceModel | 10.-ReplacingResourceModel ]] - Integrated in Wicketstuff 7.0.0-M6 / 6.20.0
 * [[ HTML5 WebVTT API | 11.-HTML5-WebVTT-API ]] - Integrated in Wicketstuff 7.0.0-M6
-* [[ HTML5 Progress | 12.-HTML5-Progress ]] - In evaluation phase
-* [[ HTML5 MediaUploadField API | 13.-HTML5-MediaUploadField-API ]] - In evaluation phase
+* [[ HTML5 Progress | 12.-HTML5-Progress ]] - Will remain in this repo
+* [[ HTML5 MediaUploadField API | 13.-HTML5-MediaUploadField-API ]] - Will remain in this repo
 * [[ HTML5 OutputField API | 14.-HTML5-OutputField-API ]] - Will remain in this repo
 * [[ DropZoneFileUpload | 15.-DropZoneFileUpload ]] - Integrated in Wicket Bootstrap Extensions 0.9.9
 
