@@ -18,6 +18,8 @@
 * [[ HTML5 MediaUploadField API | 13.-HTML5-MediaUploadField-API ]] - Will remain in this repo
 * [[ HTML5 OutputField API | 14.-HTML5-OutputField-API ]] - Will remain in this repo
 * [[ DropZoneFileUpload | 15.-DropZoneFileUpload ]] - Integrated in Wicket Bootstrap Extensions 0.9.9
+* [[ SummernoteEditor | 16.-SummernoteEditor ]] - Integrated in Wicket Bootstrap Extensions 0.9.11
+* [[ SelectizeComponent | 17.-SelectizeComponent ]] - Integrated in Wicket Stuff 7.1.0
 
 **IMPORTANT**
 -------------
