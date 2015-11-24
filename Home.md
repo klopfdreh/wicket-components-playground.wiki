@@ -21,6 +21,7 @@
 * [[ SummernoteEditor | 16.-SummernoteEditor ]] - Integrated in Wicket Bootstrap Extensions 0.9.11
 * [[ SelectizeComponent | 17.-SelectizeComponent ]] - Integrated in Wicketstuff 7.1.0
 * [[ FileSystemResourceReference | 18.-FileSystemResourceReference ]] - Integrated in Wicket 7.2.0 / 8.0.0-M1
+* [[ ExternalImage | 19.-ExternalImage ]] - Under construction
 
 **IMPORTANT**
 -------------
