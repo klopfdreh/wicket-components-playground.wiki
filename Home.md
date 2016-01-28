@@ -23,6 +23,7 @@
 * [[ FileSystemResourceReference | 18.-FileSystemResourceReference ]] - Integrated in Wicket 7.2.0 / 8.0.0-M1
 * [[ ExternalImage | 19.-ExternalImage ]] - Integrated in Wicket 7.2.0 / 8.0.0-M1
 * [[ NashornResourceReference | 20.-NashornResourceReference ]] - Wicketstuff 7.2.0 (with jdk8 setup)
+* [[ Offline Mode | 20.-OfflineMode ]] - under construction
 
 **IMPORTANT**
 -------------
