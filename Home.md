@@ -24,6 +24,7 @@
 * [[ ExternalImage | 19.-ExternalImage ]] - Integrated in Wicket 7.2.0 / 8.0.0-M1
 * [[ NashornResourceReference | 20.-NashornResourceReference ]] - Wicketstuff 7.2.0 (with jdk8 setup)
 * [[ HTML5 Offline Mode | 20.-HTML5-OfflineMode ]] - under construction
+* [[ NestedStringResourceLoader | 21.-NestedStringResourceLoader ]] - Will remain in this repo
 
 **IMPORTANT**
 -------------
