@@ -22,7 +22,7 @@
 * [[ SelectizeComponent | 17.-SelectizeComponent ]] - Integrated in Wicketstuff 7.1.0
 * [[ FileSystemResourceReference | 18.-FileSystemResourceReference ]] - Integrated in Wicket 7.2.0 / 8.0.0-M1
 * [[ ExternalImage | 19.-ExternalImage ]] - Integrated in Wicket 7.2.0 / 8.0.0-M1
-* [[ HTML5 Offline Mode | 20.-HTML5-OfflineMode ]] - under construction
+* [[ HTML5 Offline Mode | 20.-HTML5-OfflineMode ]] - Integrated in Wicketstuff 7.3.0
 * [[ NashornResourceReference | 21.-NashornResourceReference ]] - Wicketstuff 7.2.0 (with jdk8 setup)
 * [[ NestedStringResourceLoader | 22.-NestedStringResourceLoader ]] - Will remain in this repo
 
