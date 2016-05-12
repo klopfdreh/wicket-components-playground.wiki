@@ -25,6 +25,7 @@
 * [[ HTML5 Offline Mode | 20.-HTML5-OfflineMode ]] - Integrated in Wicketstuff 7.3.0
 * [[ NashornResourceReference | 21.-NashornResourceReference ]] - Wicketstuff 7.2.0 (with jdk8 setup)
 * [[ NestedStringResourceLoader | 22.-NestedStringResourceLoader ]] - Will remain in this repo
+* [[ *Servlet 4.0 Push Integration* | 22.-Servlet40PushIntegration ]] - Under construction
 
 **IMPORTANT**
 -------------
