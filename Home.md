@@ -25,7 +25,7 @@
 * [[ HTML5 Offline Mode | 20.-HTML5-OfflineMode ]] - Integrated in Wicketstuff 7.3.0
 * [[ NashornResourceReference | 21.-NashornResourceReference ]] - Wicketstuff 7.2.0 (with jdk8 setup)
 * [[ NestedStringResourceLoader | 22.-NestedStringResourceLoader ]] - Integrated in Wicket 7.4.0 / 8.0.0-M1
-* [[ PushHeaderItem (Servlet 4.0 Support) | 23.-PushHeaderItem_Servlet4Support ]] - Under construction
+* [[ PushHeaderItem (Servlet 4.0 Support) | 23.-PushHeaderItem_Servlet4Support ]] - Integrated in Wicket 8.0.0-M2
 
 **IMPORTANT**
 -------------
