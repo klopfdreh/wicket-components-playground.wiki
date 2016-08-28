@@ -26,6 +26,7 @@
 * [[ NashornResourceReference | 21.-NashornResourceReference ]] - Wicketstuff 7.2.0 (with jdk8 setup)
 * [[ NestedStringResourceLoader | 22.-NestedStringResourceLoader ]] - Integrated in Wicket 7.4.0 / 8.0.0-M1
 * [[ PushHeaderItem (Servlet 4.0 Support) | 23.-PushHeaderItem_Servlet4Support ]] - Integrated in Wicket 8.0.0-M2
+* [[ Mozilla Observatory Example | 23.-Mozilla_Observatory_Example ]] - Will remain in this repo
 
 **IMPORTANT**
 -------------
